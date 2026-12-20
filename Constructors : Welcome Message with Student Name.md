@@ -11,9 +11,40 @@ To write a Python program that creates a **Student** class with a **default cons
 5. **Execute the Program**: Instantiate the `Student` class and call the `show` method.
 
 ## 🧾 Program
+class Student:
+    def __init__(self):
+        self.name = input("Enter student name: ")
 
-Add code here
+    def display(self):
+        print("Welcome", self.name)
+
+obj = Student()
+obj.display()
+
 
 ## Output
-
+Enter student name: Tharika
+Welcome Tharika
 ## Result
+## **Ex: Constructors in Python – Welcome Message with Student Name**
+
+### **Aim**
+
+To write a Python program that creates a `Student` class with a default constructor and a method to display a welcome message along with the student's name provided by the user.
+
+### **Program**
+
+```
+class Student:    def __init__(self):        self.name = input("Enter student name: ")    def display(self):        print("Welcome", self.name)obj = Student()obj.display()
+```
+
+### **Output**
+
+```
+Enter student name: Tharika
+Welcome Tharika
+```
+
+### **Result**
+
+Thus, the Python program to create a Student class using a default constructor and display a welcome message was executed successfully, and the expected output was obtained.
