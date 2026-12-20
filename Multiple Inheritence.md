@@ -50,5 +50,5 @@ Enter second number: 10
 Addition: 30
 Subtraction: 10
 Division: 2.0
-## Result
+##  Result
 Thus, the Python program to perform addition, subtraction and division using multiple inheritance was executed successfully, and the expected output was obtained.
