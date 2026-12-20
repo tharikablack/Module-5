@@ -31,6 +31,34 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 5. Display collected information using class methods.
 
 ## Program
-Add code here
-## Sample Output
+class Details:
+    def get_name(self):
+        self.name = input("Enter name: ")
 
+class Employee(Details):
+    def display(self):
+        print("Employee Name:", self.name)
+
+class Patient(Details):
+    def display(self):
+        print("Patient Name:", self.name)
+
+e = Employee()
+print("Employee Details")
+e.get_name()
+e.display()
+
+p = Patient()
+print("\nPatient Details")
+p.get_name()
+p.display()
+## Sample Output
+Employee Details
+Enter name: Ravi
+Employee Name: Ravi
+
+Patient Details
+Enter name: Kumar
+Patient Name: Kumar
+## Result
+Thus, the Python program to demonstrate Hierarchical Inheritance using a base class and two derived classes was executed successfully, and the expected output was obtained.
